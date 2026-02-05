@@ -1,0 +1,7 @@
+{
+  "name": "ExchangeX - Exchange Student Hub",
+  "description": "A comprehensive platform for students to find, compare, and summarize exchange student reports and university information with AI assistance.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
